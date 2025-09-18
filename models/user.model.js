@@ -1,8 +1,7 @@
 const mongoose = require('mongoose');
 
 const userSchema = new mongoose.Schema({
-
-    name: {
+    email: {
         type: String,
         unique: true,
         trim: true,
@@ -11,6 +10,11 @@ const userSchema = new mongoose.Schema({
     password: {
         type: String,
         required: true,
+    },
+    role: {
+        type: String,
+        required: true,
+        default: 'user'
     },
     createdAt: {
         type: Date,

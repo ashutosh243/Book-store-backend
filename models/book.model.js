@@ -1,6 +1,6 @@
-const moongoose = require('mongoose');
+const mongoose = require('mongoose');
 
-const bookSchema = new moongoose.Schema({
+const bookSchema = new mongoose.Schema({
     name: {
         type: String,
         unique: true,
@@ -11,13 +11,11 @@ const bookSchema = new moongoose.Schema({
         type: String,
         required: true,
         trim: true,
-        unique: true
     },
     price: {
         type: String,
         requied: true,
         trim: true,
-        unique: true
     }
 });
 module.exports = mongoose.model('book', bookSchema);
